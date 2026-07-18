@@ -102,5 +102,5 @@ def main():
     skills_found = parse_skill_table(html_content)
     return
 
-if __name__ == "__main()__":
+if __name__ == "__main__":
     main()
