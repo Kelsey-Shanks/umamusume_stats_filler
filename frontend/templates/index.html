@@ -8,5 +8,25 @@
 <body>
     <h1>Hello from Localhost!</h1>
     <p>Your Flask frontend is successfully working.</p>
+    <button id='capture-btn' type="button">Capture Stats</button>
+    <p id="output-response"></p>
+    <script>
+        document.getElementById('capture-btn').addEventListener('click', () => {
+            fetch('http://127.0.0', {
+                method: 'GET',
+                headers: {
+                    'Content-Type': 'application/json'
+                }
+            })
+            .then(response => response.json())
+            .then(data => {
+                document.getElementById('output-response').innerText = data.message;
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                document.getElementById('output-response').innerText = 'Failed to run backend.';
+            });
+        });
+    </script>
 </body>
 </html>
