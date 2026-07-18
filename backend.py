@@ -63,7 +63,6 @@ def run_stats():
     stats_found = capture_stats()
     # parse stats 
     #   -> char_found var (character)
-    #   -> apps_found var (apptitudes)
     #   -> main_stats_found var
     #   -> skills_found var
 
@@ -71,7 +70,6 @@ def run_stats():
     driver.get(UMALATOR_URL)
 
     # add char
-    # add apps
     # add main stats
     add_skills(driver, skills_found)
     
