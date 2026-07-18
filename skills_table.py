@@ -54,6 +54,9 @@ def get_html():
     if response.status_code == 200:
         raw_html = response.text
         return raw_html
+    else:
+        print(f"Error reaching URL. Response code: {response.status_code}")
+        return
 
 
 def parse_skill_table(html_content):
