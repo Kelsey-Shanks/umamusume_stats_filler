@@ -80,7 +80,7 @@ def parse_skill_table(html_content):
 
             for td in cells:                    # search each cell
                 target_div1 = cell.find('div', class_='chartSkillName')
-                target_div2 = cell.find('div', class_='skillCost'):
+                target_div2 = cell.find('div', class_='skillCost')
 
                 if target_div1 is not None:     # if skill name, get name
                     name = (target_div1.find('span')).text
@@ -101,3 +101,6 @@ def main():
     html_content = get_html()
     skills_found = parse_skill_table(html_content)
     return
+
+if __name__ == "__main()__":
+    main()
