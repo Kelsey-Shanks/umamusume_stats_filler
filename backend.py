@@ -3,7 +3,7 @@
 # This file contains the constant collections of data
 
 from flask import Flask, jsonify
-from flask_cors import flask_cors
+from flask_cors import CORS
 
 from capture import main as capture_stats
 
