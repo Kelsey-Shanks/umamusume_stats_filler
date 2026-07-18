@@ -211,7 +211,7 @@ def main(image):
 
     return
 
-horse_tests = ["horses/horse_1.png","horses/horse_2.png","horses/horse_3.png","horses/horse_4.png"]
+horse_tests = ["test-horses/uma_1.png","test-horses/uma_2.png","test-horses/uma_3.png","test-horses/uma_4.png"]
 main(horse_tests[1])
 
 #for horse in horse_tests:
