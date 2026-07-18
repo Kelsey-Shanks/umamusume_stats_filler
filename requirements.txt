@@ -2,3 +2,6 @@ selenium
 webdriver-manager
 flask
 flask-cors
+opencv-python
+pytesseract==0.3.10
+Pillow
