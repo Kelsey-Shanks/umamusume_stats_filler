@@ -100,6 +100,7 @@ def parse_skill_table(html_content):
 def main():
     html_content = get_html()
     skills_found = parse_skill_table(html_content)
+    print("Process concluded.")
     return
 
 if __name__ == "__main__":
